@@ -1,0 +1,74 @@
+*, *::before, *::after{ box-sizing: border-box; }
+html, body{ margin: 0; }
+body{
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans); font-size: var(--fs-md); line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+button{ font: inherit; color: inherit; }
+:focus{ outline: none; }
+:focus-visible{ outline: 2px solid var(--focus); outline-offset: 3px; border-radius: var(--r-sm); }
+.sr{ position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Cabeçalho */
+.topo{
+  max-width: 1240px; margin: 0 auto; padding: var(--sp-10) var(--sp-7) var(--sp-7);
+  display: flex; align-items: baseline; gap: var(--sp-5); flex-wrap: wrap;
+}
+.topo h1{ margin: 0; font-size: var(--fs-2xl); font-weight: var(--fw-semibold); letter-spacing: -.01em; }
+.topo p{ margin: 0; color: var(--ink-3); }
+.topo .assinatura{ margin-left: auto; font-size: var(--fs-cap); letter-spacing: .3em; text-transform: uppercase; color: var(--ink-3); }
+
+/* Grade */
+.grade{
+  max-width: 1240px; margin: 0 auto; padding: 0 var(--sp-7) var(--sp-11);
+  display: grid; gap: var(--sp-4);
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+/* Cartão com borda que acende perto do cursor */
+.cartao{
+  --mx: -999px; --my: -999px;
+  position: relative; border-radius: var(--r-xl);
+  background: var(--surface);
+  display: flex; flex-direction: column;
+  animation: entrar var(--dur-4) var(--ease) both;
+  animation-delay: calc(var(--i) * 45ms);
+}
+.cartao::before{
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background:
+    radial-gradient(260px circle at var(--mx) var(--my), var(--brilho-borda), transparent 70%),
+    var(--line);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.cartao::after{
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(320px circle at var(--mx) var(--my), var(--brilho-fundo), transparent 60%);
+}
+@keyframes entrar{ from{ opacity: 0; transform: translateY(12px) scale(.98); } }
+
+.cartao-num{
+  position: absolute; top: var(--sp-4); left: var(--sp-5);
+  font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); opacity: .7;
+}
+.palco{
+  position: relative; z-index: 1; height: 190px;
+  display: grid; place-items: center; padding: var(--sp-5);
+}
+.rodape{ position: relative; z-index: 1; padding: 0 var(--sp-5) var(--sp-5); text-align: center; }
+.rodape h2{ margin: 0; font-size: var(--fs-md); font-weight: var(--fw-medium); }
+.rodape p{ margin: var(--sp-1) 0 0; font-size: var(--fs-cap); color: var(--ink-3); }
+
+@media (max-width: 560px){
+  .topo{ padding: var(--sp-8) var(--sp-5) var(--sp-5); }
+  .topo .assinatura{ margin-left: 0; }
+  .grade{ padding: 0 var(--sp-5) var(--sp-10); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
+  .palco{ height: 160px; padding: var(--sp-3); overflow: hidden; }
+  .palco .seg button{ padding: 0 var(--sp-3); }
+  .incl{ width: 100%; }
+  .palco .curtir{ padding: var(--sp-3) var(--sp-5) var(--sp-3) var(--sp-4); }
+  .rodape p{ display: none; }
+}
