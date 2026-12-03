@@ -11,7 +11,7 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 <!-- só o que o Herri pediu; cada linha com a origem -->
 
 - [ ] Herri revisar a primeira versão da galeria (prévia https://claude.ai/artifact/U9q5tpb6wzNritr7qgMBiq) e dizer o que trocar. Origem: pedido do Herri em 2026-12-03, "vamos pela galeria".
-- [ ] Perguntar ao Herri se pode enviar a branch `claude/project-thread-axewcp` e abrir PR. Nada foi enviado ainda.
+- [ ] Herri revisar e juntar ao main o PR da galeria (branch `claude/project-thread-axewcp`).
 - [ ] Escolher qual identidade visual é a base: `fmea-vivo/design/tokens.css` (IBM Plex Sans, azul #2350c8) ou `ci-confiabilidade-inteligente/apps/web` (Next 15.5, navy #1B2A4A). Origem: pedido do Herri em 2026-12-03, ainda sem resposta.
 
 ## Decisões
@@ -21,6 +21,7 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 - 2026-12-03: retomada após compactação por `CLAUDE.md` mais `ESTADO.md` mais hooks `PreCompact` e `SessionStart`. Origem: pedido do Herri em 2026-12-03.
 
 - 2026-12-03: o projeto novo começa pela galeria de microinterações, em `galeria/` com Vite, React e TypeScript. Origem: mensagem do Herri "vamos pela galeria".
+- 2026-12-03: enviar a branch e abrir PR da galeria. Origem: Herri escolheu "Enviar e abrir PR" no cartão de decisão.
 - 2026-12-03: a galeria usa provisoriamente o tema escuro de `fmea-vivo/design/tokens.css`, por palpite de Claude, até o Herri escolher a base visual. Origem: `galeria/src/estilos/tokens.css`.
 
 ## Feito
@@ -33,7 +34,7 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 ## Próximo passo
 
-Esperar a revisão do Herri sobre a galeria e a autorização para enviar a branch.
+Esperar a revisão do Herri sobre a galeria e o PR.
 
 ## Não verificado
 
