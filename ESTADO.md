@@ -10,6 +10,8 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 <!-- só o que o Herri pediu; cada linha com a origem -->
 
+- [ ] Herri revisar a primeira versão da galeria (prévia https://claude.ai/artifact/U9q5tpb6wzNritr7qgMBiq) e dizer o que trocar. Origem: pedido do Herri em 2026-12-03, "vamos pela galeria".
+- [ ] Perguntar ao Herri se pode enviar a branch `claude/project-thread-axewcp` e abrir PR. Nada foi enviado ainda.
 - [ ] Escolher qual identidade visual é a base: `fmea-vivo/design/tokens.css` (IBM Plex Sans, azul #2350c8) ou `ci-confiabilidade-inteligente/apps/web` (Next 15.5, navy #1B2A4A). Origem: pedido do Herri em 2026-12-03, ainda sem resposta.
 
 ## Decisões
@@ -27,7 +29,7 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 - `CLAUDE.md`, `ESTADO.md` e `.claude/` com os hooks de compactação. Prova: primeiro commit deste repositório.
 
-- Galeria com 12 microinterações, build sem erro, testada no Chromium em 1280 px e 390 px. Prova: `galeria/` no commit da galeria.
+- Galeria com 12 microinterações, build sem erro, testada no Chromium em 1280 px e 390 px. Prova: commit 4f5d2a9 e a pasta `galeria/`.
 
 ## Próximo passo
 
