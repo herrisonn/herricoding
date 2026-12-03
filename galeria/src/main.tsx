@@ -6,6 +6,7 @@ import '@fontsource/ibm-plex-sans/600.css'
 import './estilos/tokens.css'
 import './estilos/galeria.css'
 import './interacoes/interacoes.css'
+import './interacoes/areas.css'
 import App from './App'
 
 createRoot(document.getElementById('raiz')!).render(
