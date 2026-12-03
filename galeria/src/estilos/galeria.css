@@ -19,9 +19,34 @@ button{ font: inherit; color: inherit; }
 .topo p{ margin: 0; color: var(--ink-3); }
 .topo .assinatura{ margin-left: auto; font-size: var(--fs-cap); letter-spacing: .3em; text-transform: uppercase; color: var(--ink-3); }
 
+/* Filtro por área */
+.filtros{
+  position: sticky; top: 0; z-index: 5;
+  max-width: 1240px; margin: 0 auto; padding: var(--sp-4) var(--sp-7);
+  display: flex; gap: var(--sp-3); overflow-x: auto; scrollbar-width: none;
+  background: linear-gradient(var(--bg) 70%, transparent);
+}
+.filtros button{
+  flex: none; display: inline-flex; align-items: center; gap: var(--sp-3);
+  height: 34px; padding: 0 var(--sp-5); border-radius: var(--r-pill);
+  border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-2);
+  font-size: var(--fs-sm); font-weight: var(--fw-medium); cursor: pointer;
+  transition: background var(--dur-2) var(--ease), color var(--dur-2) var(--ease), border-color var(--dur-2) var(--ease);
+}
+.filtros button:hover{ color: var(--ink); border-color: var(--ink-3); }
+.filtros button span{ font-size: 11px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.filtros button.ativo{ background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.filtros button.ativo span{ color: var(--bg); opacity: .6; }
+
+/* Seções por área */
+.secao{ max-width: 1240px; margin: 0 auto; padding: var(--sp-7) var(--sp-7) var(--sp-8); }
+.secao-topo{ display: flex; align-items: baseline; gap: var(--sp-4); flex-wrap: wrap; margin-bottom: var(--sp-5); }
+.secao-topo h2{ margin: 0; font-size: var(--fs-xl); font-weight: var(--fw-semibold); }
+.secao-topo p{ margin: 0; color: var(--ink-3); font-size: var(--fs-sm); }
+main{ padding-bottom: var(--sp-11); }
+
 /* Grade */
 .grade{
-  max-width: 1240px; margin: 0 auto; padding: 0 var(--sp-7) var(--sp-11);
   display: grid; gap: var(--sp-4);
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
 }
@@ -59,16 +84,17 @@ button{ font: inherit; color: inherit; }
   display: grid; place-items: center; padding: var(--sp-5);
 }
 .rodape{ position: relative; z-index: 1; padding: 0 var(--sp-5) var(--sp-5); text-align: center; }
-.rodape h2{ margin: 0; font-size: var(--fs-md); font-weight: var(--fw-medium); }
+.rodape h3{ margin: 0; font-size: var(--fs-md); font-weight: var(--fw-medium); }
 .rodape p{ margin: var(--sp-1) 0 0; font-size: var(--fs-cap); color: var(--ink-3); }
 
 @media (max-width: 560px){
   .topo{ padding: var(--sp-8) var(--sp-5) var(--sp-5); }
   .topo .assinatura{ margin-left: 0; }
-  .grade{ padding: 0 var(--sp-5) var(--sp-10); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
-  .palco{ height: 160px; padding: var(--sp-3); overflow: hidden; }
+  .filtros{ padding: var(--sp-3) var(--sp-5); }
+  .secao{ padding: var(--sp-5) var(--sp-5) var(--sp-6); }
+  .grade{ grid-template-columns: minmax(0, 1fr); gap: var(--sp-3); }
+  .palco{ height: 180px; padding: var(--sp-3); overflow: hidden; }
   .palco .seg button{ padding: 0 var(--sp-3); }
   .incl{ width: 100%; }
   .palco .curtir{ padding: var(--sp-3) var(--sp-5) var(--sp-3) var(--sp-4); }
-  .rodape p{ display: none; }
 }
