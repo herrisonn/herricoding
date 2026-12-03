@@ -1,6 +1,6 @@
 # Estado do trabalho
 
-Atualizado em 2026-12-03 por Claude, a partir do pedido do Herri no Projeto brabo.
+Atualizado em 2026-12-03 por Claude, depois da primeira versão da galeria.
 
 ## Objetivo
 
@@ -18,18 +18,24 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 - 2026-12-03: retomada após compactação por `CLAUDE.md` mais `ESTADO.md` mais hooks `PreCompact` e `SessionStart`. Origem: pedido do Herri em 2026-12-03.
 
+- 2026-12-03: o projeto novo começa pela galeria de microinterações, em `galeria/` com Vite, React e TypeScript. Origem: mensagem do Herri "vamos pela galeria".
+- 2026-12-03: a galeria usa provisoriamente o tema escuro de `fmea-vivo/design/tokens.css`, por palpite de Claude, até o Herri escolher a base visual. Origem: `galeria/src/estilos/tokens.css`.
+
 ## Feito
 
 <!-- tarefa, prova (commit ou arquivo) -->
 
 - `CLAUDE.md`, `ESTADO.md` e `.claude/` com os hooks de compactação. Prova: primeiro commit deste repositório.
 
+- Galeria com 12 microinterações, build sem erro, testada no Chromium em 1280 px e 390 px. Prova: `galeria/` no commit da galeria.
+
 ## Próximo passo
 
-Perguntar ao Herri qual identidade visual é a base do projeto novo.
+Esperar a revisão do Herri sobre a galeria e a autorização para enviar a branch.
 
 ## Não verificado
 
 <!-- o que apareceu em resumo ou suposição e ainda não foi conferido -->
 
-- Nada por enquanto.
+- A prévia publicada no claude.ai não foi aberta por Claude; a mesma build foi testada só no navegador do container.
+- Não testei em Safari nem em celular de verdade.
