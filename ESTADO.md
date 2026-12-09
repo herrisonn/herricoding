@@ -1,6 +1,6 @@
 # Estado do trabalho
 
-Atualizado em 2026-12-04 por Claude, ao enviar o painel de manutenção.
+Atualizado em 2026-12-09 por Claude, ao reformular o perfil do GitHub.
 
 ## Objetivo
 
@@ -10,10 +10,17 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 <!-- só o que o Herri pediu; cada linha com a origem -->
 
-- [ ] Herri revisar o PR do painel de manutenção e juntar ao main. Origem: Herri escolheu "Enviar e abrir PR" no cartão em 2026-12-04.
+- [ ] Herri passar o endereço do LinkedIn para o portfólio e o perfil. Origem: PR do portfólio e pedido do perfil em 2026-12-09.
+- [ ] Herri ligar o GitHub Pages (Settings, Pages, Source: GitHub Actions) e ajustar descrição, tópicos, branch padrão main e visibilidade dos repositórios antigos; o proxy desta sessão recusa escrita em configurações. Origem: Herri escolheu "Aplicar tudo" em 2026-12-09.
 - [ ] Escolher qual identidade visual é a base: `fmea-vivo/design/tokens.css` (IBM Plex Sans, azul #2350c8) ou `ci-confiabilidade-inteligente/apps/web` (Next 15.5, navy #1B2A4A). Origem: pedido do Herri em 2026-12-03, ainda sem resposta.
 
 ## Decisões
+
+- 2026-12-09: perfil do GitHub reformulado; PR 4 (painel) e PR 5 (portfólio) juntados ao main, README na raiz e site no GitHub Pages com portfólio, galeria e painel. Origem: Herri escolheu "Aplicar tudo" no cartão em 2026-12-09.
+
+- 2026-12-09: portfólio sem "aberto a vagas", sem avisos de dado fictício e sem tom de ataque a processo manual; nome exibido Herrison Barros (Herri é apelido). Origem: mensagens do Herri em 2026-12-09 11:22 e 11:23.
+
+- 2026-12-09: portfólio em Vite, TypeScript, GSAP e Lenis, sem React, paleta da galeria mais âmbar #f0b54a no papel do dourado do vídeo. ROR aparece só como desenho e números de processo, sem print, porque o Herri rejeitou a vitrine HTML do ROR em 2026-12-04. Origem: decisão de Claude, a confirmar com o Herri.
 
 <!-- data, decisão, origem -->
 
@@ -30,6 +37,8 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 ## Feito
 
+- PR 4 do painel juntado ao main em 2026-12-09. Prova: origin/main.
+
 <!-- tarefa, prova (commit ou arquivo) -->
 
 - `CLAUDE.md`, `ESTADO.md` e `.claude/` com os hooks de compactação. Prova: primeiro commit deste repositório.
@@ -39,9 +48,13 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 - Painel de manutenção com 4 telas, build sem erro, testado no Chromium em 1440 px e 390 px sem erro no console, fluxo de fechar OS testado. Prova: commit 0ec7e46. Prévia: https://claude.ai/artifact/4xDzSjhJBEAKq6jaeNrhy6.
 
+- PR 3 das 48 interações juntado ao main. Prova: commit 32598cc em origin/main.
+
+- Portfólio animado com 7 cenas, build sem erro, testado no Chromium em 1440 px e 390 px sem erro no console. Prova: `portfolio/` e vídeo em `/mnt/project-files/portfolio-animado/`.
+
 ## Próximo passo
 
-Esperar o Herri revisar e juntar o PR do painel de manutenção.
+Esperar o Herri fazer os ajustes de configuração do passo a passo do perfil.
 
 ## Não verificado
 

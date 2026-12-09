@@ -1,0 +1,48 @@
+# Publica o portfólio na raiz do GitHub Pages, com a galeria e o painel em subpastas.
+# Precisa de Settings, Pages, Source: GitHub Actions.
+name: Site no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Construir portfólio, galeria e painel
+        run: |
+          for d in portfolio galeria painel; do
+            (cd "$d" && npm ci && npm run build)
+          done
+          mkdir -p site
+          cp -r portfolio/dist/. site/
+          cp -r galeria/dist site/galeria
+          cp -r painel/dist site/painel
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
