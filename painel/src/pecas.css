@@ -1,0 +1,104 @@
+/* Estilos das peças trazidas da galeria (galeria/src), sem o prefixo .palco. */
+.rolante{ display: inline-grid; overflow: hidden; vertical-align: bottom; font-variant-numeric: tabular-nums; }
+.rolante-num{ display: inline-block; }
+.rolante-num.sobe{ animation: rolar-sobe var(--dur-3) var(--mola); }
+.rolante-num.desce{ animation: rolar-desce var(--dur-3) var(--mola); }
+.odo{ display: inline-flex; font-variant-numeric: tabular-nums; }
+.odo-casa{ display: inline-block; height: 1.2em; line-height: 1.2em; overflow: hidden; }
+.odo-coluna{ display: flex; flex-direction: column; transition: transform var(--dur-4) var(--mola); }
+.odo-coluna span{ height: 1.2em; }
+.anel{ position: relative; display: inline-grid; place-items: center; flex: none; }
+.anel svg{ position: absolute; inset: 0; transform: rotate(-90deg); }
+.anel-arco{ transition: stroke-dashoffset var(--dur-4) var(--ease), stroke var(--dur-3) var(--ease); }
+.anel-meio{ position: relative; font-variant-numeric: tabular-nums; }
+.peca-btn, .pecas-botoes button{
+  height: 32px; padding: 0 var(--sp-5); border-radius: var(--r-sm); font-size: var(--fs-sm); font-weight: var(--fw-medium);
+  background: var(--surface-3); color: var(--ink);
+  transition: background var(--dur-2) var(--ease), transform var(--dur-1) var(--ease), opacity var(--dur-2) var(--ease);
+}
+.peca-btn:hover, .pecas-botoes button:hover{ background: #323a44; }
+.peca-btn:active, .pecas-botoes button:active{ transform: scale(.95); }
+.deslizar{ position: relative; width: 100%; max-width: 220px; height: 52px; border-radius: var(--r-pill); background: var(--surface-2); overflow: hidden; touch-action: none; }
+.deslizar-preenche{ position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: linear-gradient(90deg, var(--accent-soft), rgba(122,162,255,.35)); transition: width var(--dur-4) var(--mola), background var(--dur-3) var(--ease); }
+.deslizar.arrastando .deslizar-preenche{ transition: none; }
+.deslizar.feito .deslizar-preenche{ background: rgba(76,195,138,.25); }
+.deslizar-texto{ position: absolute; inset: 0; display: grid; place-items: center; padding-left: 40px; font-size: var(--fs-cap); color: var(--ink-2); opacity: calc(1 - var(--p) * 1.4); pointer-events: none; }
+.deslizar.feito .deslizar-texto{ opacity: 1; color: var(--ok); padding-left: 0; padding-right: 40px; }
+.deslizar-alca{ position: absolute; top: 4px; left: 4px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: var(--bg); display: grid; place-items: center; cursor: grab; touch-action: none; transition: transform var(--dur-4) var(--mola), background var(--dur-3) var(--ease); }
+.deslizar.arrastando .deslizar-alca{ transition: none; cursor: grabbing; }
+.deslizar.feito .deslizar-alca{ background: var(--ok); }
+.deslizar-alca path{ fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.check{ width: 100%; max-width: 200px; display: grid; gap: var(--sp-3); }
+.check-topo{ display: flex; justify-content: space-between; font-size: var(--fs-cap); color: var(--ink-3); }
+.check-topo b{ color: var(--ink); font-variant-numeric: tabular-nums; }
+.check-barra{ height: 4px; border-radius: 2px; background: var(--surface-3); overflow: hidden; }
+.check-barra i{ display: block; height: 100%; background: var(--accent); transition: width var(--dur-4) var(--mola), background var(--dur-3) var(--ease); }
+.check.completo .check-barra i{ background: var(--ok); }
+.check ul{ list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.check li button{ width: 100%; display: flex; align-items: center; gap: var(--sp-3); padding: 3px var(--sp-2); border-radius: var(--r-sm); font-size: var(--fs-sm); color: var(--ink-2); text-align: left; transition: color var(--dur-2) var(--ease), background var(--dur-2) var(--ease); }
+.check li button:hover{ background: var(--surface-2); }
+.check li button.marcado{ color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--line-strong); }
+.check-caixa{ width: 16px; height: 16px; border-radius: 4px; border: 1.5px solid var(--line-strong); display: grid; place-items: center; flex: none; transition: background var(--dur-2) var(--ease), border-color var(--dur-2) var(--ease), transform var(--dur-3) var(--mola); }
+.check-caixa svg{ width: 12px; height: 12px; }
+.check-caixa path{ fill: none; stroke: var(--bg); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 24; stroke-dashoffset: 24; transition: stroke-dashoffset var(--dur-3) var(--ease); }
+.marcado .check-caixa{ background: var(--accent); border-color: var(--accent); transform: scale(1.08); }
+.check.completo .marcado .check-caixa{ background: var(--ok); border-color: var(--ok); }
+.marcado .check-caixa path{ stroke-dashoffset: 0; }
+.prio{ display: grid; justify-items: center; gap: var(--sp-5); }
+.prio-chip{ display: inline-flex; align-items: center; gap: var(--sp-3); height: 40px; padding: 0 var(--sp-6); border-radius: var(--r-pill); background: color-mix(in srgb, var(--cor) 16%, var(--surface-2)); color: var(--cor); font-weight: var(--fw-semibold); transition: background var(--dur-3) var(--ease), color var(--dur-3) var(--ease), transform var(--dur-1) var(--ease); }
+.prio-chip:active{ transform: scale(.95); }
+.prio-ponto{ width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.prio-chip.urgente .prio-ponto{ animation: ponto-urgente 1s infinite; }
+.prio-nome{ display: inline-block; animation: rolar-sobe var(--dur-3) var(--mola); }
+.prio-escala{ display: flex; gap: var(--sp-2); }
+.prio-escala i{ width: 22px; height: 4px; border-radius: 2px; background: var(--surface-3); transition: background var(--dur-3) var(--ease); }
+.prio-escala i.on{ background: var(--cor); }
+.horimetro{ display: grid; justify-items: center; gap: var(--sp-4); text-align: center; }
+.horimetro-visor{ display: inline-flex; align-items: baseline; gap: var(--sp-2); padding: var(--sp-3) var(--sp-5); border-radius: var(--r-sm); background: #07090b; border: 1px solid var(--line-strong); font-family: var(--font-mono); font-size: 26px; color: var(--ok); text-shadow: 0 0 10px rgba(76,195,138,.45); }
+.horimetro-visor small{ font-size: var(--fs-sm); color: var(--ink-3); text-shadow: none; }
+.horimetro-rotulo{ font-size: var(--fs-cap); color: var(--ink-3); max-width: 190px; }
+.segurar{ display: grid; justify-items: center; gap: var(--sp-4); }
+.segurar-btn{ position: relative; width: 72px; height: 72px; border-radius: 50%; background: var(--surface-2); display: grid; place-items: center; touch-action: none; user-select: none; transition: transform var(--dur-2) var(--ease), background var(--dur-3) var(--ease); }
+.segurar-btn.segurando{ transform: scale(.94); }
+.segurar-btn.bloqueado{ background: rgba(226,182,72,.14); }
+.segurar-anel{ position: absolute; inset: 0; transform: rotate(-90deg); }
+.segurar-anel circle{ fill: none; stroke: var(--alerta); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 208; stroke-dashoffset: 208; transition: stroke-dashoffset 200ms var(--ease); }
+.segurar-cadeado{ width: 28px; height: 28px; }
+.segurar-cadeado rect{ fill: var(--ink-2); transition: fill var(--dur-3) var(--ease); }
+.segurar-cadeado .haste{ fill: none; stroke: var(--ink-2); stroke-width: 2.2; stroke-linecap: round; transform: translateY(-3px); transition: transform var(--dur-4) var(--mola), stroke var(--dur-3) var(--ease); }
+.segurar-texto{ font-size: var(--fs-cap); color: var(--ink-3); }
+.peca{ width: 100%; max-width: 210px; display: grid; gap: var(--sp-3); justify-items: center; }
+.peca-linha{ width: 100%; display: flex; align-items: center; gap: var(--sp-4); padding: var(--sp-3) var(--sp-4); border-radius: var(--r-md); background: var(--surface-2); }
+.peca-icone svg{ width: 24px; height: 24px; display: block; }
+.peca-icone circle{ fill: none; stroke: var(--ink-3); stroke-width: 2; }
+.peca-nome{ flex: 1; display: grid; line-height: 1.3; }
+.peca-nome b{ font-size: var(--fs-sm); font-weight: var(--fw-medium); }
+.peca-nome small{ font-size: 11px; color: var(--ink-3); }
+.peca-qtd{ font-size: 22px; font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; animation: bater var(--dur-4) var(--mola); }
+.peca-aviso{ font-size: var(--fs-cap); color: var(--ok); transition: color var(--dur-3) var(--ease); }
+.peca.baixo .peca-aviso, .peca.baixo .peca-qtd{ color: var(--alerta); }
+.peca.zero .peca-aviso, .peca.zero .peca-qtd{ color: var(--erro); }
+.oee{ display: flex; align-items: center; gap: var(--sp-5); }
+.oee-aneis{ position: relative; width: 102px; height: 102px; display: grid; place-items: center; }
+.oee-aneis .anel{ position: absolute; }
+.oee-num{ position: relative; font-size: var(--fs-lg); }
+.oee-legenda{ display: grid; gap: var(--sp-2); font-size: 11px; color: var(--ink-2); text-align: left; }
+.oee-legenda span{ display: flex; align-items: center; gap: var(--sp-3); white-space: nowrap; }
+.oee-legenda i{ width: 8px; height: 8px; border-radius: 2px; }
+.pecas{ position: relative; width: 100%; max-width: 210px; display: grid; gap: var(--sp-3); }
+.pecas-topo{ display: flex; align-items: baseline; gap: var(--sp-3); }
+.pecas-topo b{ font-size: 28px; font-weight: var(--fw-semibold); }
+.pecas-topo > span{ font-size: var(--fs-cap); color: var(--ink-3); }
+.pecas-barra{ height: 8px; border-radius: 4px; background: var(--surface-3); overflow: hidden; }
+.pecas-barra i{ display: block; height: 100%; border-radius: inherit; background: var(--accent); transition: width var(--dur-4) var(--mola), background var(--dur-3) var(--ease); }
+.pecas.bateu .pecas-barra i{ background: var(--ok); }
+.pecas-meta{ font-size: 11px; color: var(--ink-3); }
+.pecas.bateu .pecas-meta{ color: var(--ok); }
+.pecas-botoes{ display: flex; gap: var(--sp-3); }
+.pecas-botoes .boa{ background: var(--accent); color: var(--accent-ink); }
+.pecas-botoes .boa:hover{ background: var(--accent-hover); }
+.pecas-botoes .ref{ color: var(--erro); }
+@keyframes rolar-sobe{ from{ transform: translateY(70%); opacity: 0; } }
+@keyframes rolar-desce{ from{ transform: translateY(-70%); opacity: 0; } }
+@keyframes bater{ 0%{ transform: scale(.6); } 50%{ transform: scale(1.25); } 100%{ transform: scale(1); } }
+@keyframes ponto-urgente{ 0%{ box-shadow: 0 0 0 0 rgba(255,128,117,.7); } 100%{ box-shadow: 0 0 0 10px rgba(255,128,117,0); } }
