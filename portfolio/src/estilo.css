@@ -139,7 +139,7 @@ p{ margin: 0; }
 .abertura__arte{ position: relative; }
 .arte{ width: 100%; height: auto; overflow: visible; }
 .arte__formula{ font-family: var(--mono); font-size: 13px; fill: var(--ink-3); }
-.arte__erro{ font-family: var(--mono); font-size: 14px; font-weight: 600; fill: var(--erro); }
+.arte__erro{ font-family: var(--mono); font-size: 14px; font-weight: 600; fill: var(--ambar); }
 .barra{ fill: var(--azul); }
 .barra--proj{ fill: none; stroke: var(--azul); stroke-width: 2; stroke-dasharray: 6 6; }
 .tendencia{ fill: none; stroke: var(--ambar); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
@@ -278,9 +278,9 @@ p{ margin: 0; }
   padding: 120px 24px 40px; position: relative;
   background: radial-gradient(ellipse 60% 50% at 50% 45%, rgba(36,64,127,.35), transparent 70%);
 }
-.contato__marca{ display: flex; align-items: center; gap: 18px; }
+.contato__marca{ display: flex; align-items: center; gap: 18px; flex-wrap: wrap; justify-content: center; }
 .marca-svg--grande{ width: clamp(56px, 7vw, 92px); height: auto; }
-.contato__nome{ font-size: clamp(56px, 10vw, 140px); letter-spacing: -0.045em; line-height: 1; }
+.contato__nome{ font-size: clamp(40px, 8vw, 112px); letter-spacing: -0.045em; line-height: 1; }
 .contato__frase{ color: var(--ink-2); font-size: clamp(17px, 1.6vw, 21px); max-width: 40ch; }
 .pilula{ background: var(--ambar); color: #14110a; font-weight: 600; padding: 10px 22px; border-radius: 999px; }
 .contato__acoes{ justify-content: center; margin-top: 10px; }

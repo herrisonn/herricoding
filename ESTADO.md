@@ -1,6 +1,6 @@
 # Estado do trabalho
 
-Atualizado em 2026-12-09 por Claude, ao entregar o portfólio animado.
+Atualizado em 2026-12-09 por Claude, depois da segunda versão do portfólio.
 
 ## Objetivo
 
@@ -14,6 +14,8 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 - [ ] Escolher qual identidade visual é a base: `fmea-vivo/design/tokens.css` (IBM Plex Sans, azul #2350c8) ou `ci-confiabilidade-inteligente/apps/web` (Next 15.5, navy #1B2A4A). Origem: pedido do Herri em 2026-12-03, ainda sem resposta.
 
 ## Decisões
+
+- 2026-12-09: portfólio sem "aberto a vagas", sem avisos de dado fictício e sem tom de ataque a processo manual; nome exibido Herrison Barros (Herri é apelido). Origem: mensagens do Herri em 2026-12-09 11:22 e 11:23.
 
 - 2026-12-09: portfólio em Vite, TypeScript, GSAP e Lenis, sem React, paleta da galeria mais âmbar #f0b54a no papel do dourado do vídeo. ROR aparece só como desenho e números de processo, sem print, porque o Herri rejeitou a vitrine HTML do ROR em 2026-12-04. Origem: decisão de Claude, a confirmar com o Herri.
 

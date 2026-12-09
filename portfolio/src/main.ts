@@ -153,7 +153,6 @@ function artePlanilhaLoop() {
     .fromTo(tracosPlanilha, { drawSVG: "0%" }, { drawSVG: "100%", duration: 1.1, stagger: 0.08, ease: "power2.inOut" })
     .fromTo(".arte__formula", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.4 }, "-=0.3")
     .fromTo(".arte__erro", { autoAlpha: 0, scale: 0.4, transformOrigin: "50% 50%" }, { autoAlpha: 1, scale: 1, duration: 0.5, stagger: 0.25, ease: "back.out(3)" })
-    .to(".arte__erro", { autoAlpha: 0.25, duration: 0.12, repeat: 3, yoyo: true })
     .to(planilha, { autoAlpha: 0, scale: 0.92, duration: 0.6, ease: "power2.in" }, "+=0.5")
     .set(".arte__grafico", { autoAlpha: 1 })
     .fromTo(".arte__grafico > path.traco", { drawSVG: "0%" }, { drawSVG: "100%", duration: 0.6 })
@@ -190,8 +189,7 @@ function cenaVirada() {
   tl.set(".cena--2", { autoAlpha: 1 })
     .from(".cena--2 .cena__sobre", { autoAlpha: 0, letterSpacing: "0.8em", duration: 0.8 })
     .from(".cena--2 .item", { y: 70, autoAlpha: 0, filter: "blur(8px)", stagger: 0.45 }, "-=0.4")
-    .to(".cena--2 .riscado", { "--risco": 1, duration: 0.6, ease: "power2.inOut" }, "-=0.8")
-    .from(".cena--2 .item--forte", { scale: 0.9, duration: 0.6 }, "<")
+    .from(".cena--2 .item--forte", { scale: 0.9, duration: 0.6 }, "-=0.4")
     .to({}, { duration: 0.8 })
     .to(".cena--2", { autoAlpha: 0, y: -60, duration: 0.8, ease: "power2.in" });
 
@@ -357,7 +355,6 @@ function contato() {
     .from(".contato .marca-centro", { scale: 0, transformOrigin: "50% 50%", duration: 0.5, ease: "back.out(3)" }, "-=0.3")
     .from(nome.chars, { yPercent: 110, stagger: 0.04, duration: 0.8, ease: "expo.out" }, "-=0.6")
     .from(".contato__frase", { autoAlpha: 0, y: 20, duration: 0.6 }, "-=0.3")
-    .from(".pilula", { scale: 0.4, autoAlpha: 0, duration: 0.7, ease: "back.out(2.2)" }, "-=0.2")
     .from(".contato__acoes .botao", { y: 30, autoAlpha: 0, stagger: 0.1, duration: 0.6 }, "-=0.3");
 }
 

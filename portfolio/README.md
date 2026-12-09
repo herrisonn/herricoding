@@ -1,6 +1,6 @@
 # Portfólio animado
 
-Página única do Herri, contada em cenas como um vídeo curto que avança com a rolagem. Sem Streamlit: HTML, CSS e TypeScript com GSAP (ScrollTrigger, SplitText e DrawSVG, gratuitos desde a versão 3.13) e Lenis para a rolagem suave.
+Página única de Herrison Barros, contada em cenas como um vídeo curto que avança com a rolagem. Sem Streamlit: HTML, CSS e TypeScript com GSAP (ScrollTrigger, SplitText e DrawSVG, gratuitos desde a versão 3.13) e Lenis para a rolagem suave.
 
 ## Rodar
 
@@ -19,13 +19,13 @@ npm run build    # gera dist/, que pode ir para GitHub Pages ou qualquer hospeda
 4. Projetos num trilho horizontal no computador e em pilha no celular, com recorte da imagem e paralaxe.
 5. Método: uma linha que se desenha ligando quatro passos.
 6. Ferramentas em faixas corridas que aceleram com a velocidade da rolagem.
-7. Contato: a marca se revela como no fim de um vídeo.
+7. Contato: o nome se revela como no fim de um vídeo.
 
 Quem pede menos movimento no sistema vê tudo parado e legível.
 
 ## Dados
 
-Nenhum dado de empresa. As capturas do painel de manutenção e da galeria vêm de projetos deste repositório com dados fictícios. O mini painel comercial é um desenho com valores inventados. Os números (145 tabelas, 9 fontes, 5 vezes, 3 erros, mais de 1.300 medidas) são de processo e já foram liberados para divulgação.
+Nenhum dado de empresa. As capturas do painel de manutenção e da galeria vêm de projetos deste repositório com dados fictícios. O mini painel comercial é um desenho com valores inventados. Os números (145 tabelas, 9 fontes, 65 telas, mais de 1.300 medidas) são de processo e já foram liberados para divulgação. A página não mostra avisos de fictício nem diz que está aberto a vagas, a pedido do Herri em 2026-12-09.
 
 ## Falta do Herri
 
