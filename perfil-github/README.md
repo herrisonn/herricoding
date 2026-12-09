@@ -38,4 +38,4 @@ Sou o Herrison Barros. Construo painéis em Power BI, automações em Python e i
 
 ### Contato
 
-[Portfólio](https://herrisonn.github.io/herricoding/).
+Os trabalhos estão no [portfólio](https://herrisonn.github.io/herricoding/).
