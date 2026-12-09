@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Herri: dados que viram decisão</title>
+  <meta name="description" content="Portfólio do Herri: Power BI, automação em Python e painéis de manutenção e inteligência comercial. Todos os dados mostrados são fictícios." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%237aa2ff' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23f0b54a'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Abertura: contador e cortina -->
+  <div class="carregando" aria-hidden="true">
+    <div class="carregando__marca">
+      <svg viewBox="0 0 64 64" class="marca-svg"><circle class="marca-anel" cx="32" cy="32" r="22" /><circle class="marca-centro" cx="32" cy="32" r="7" /></svg>
+      <span class="carregando__nome">herricoding</span>
+    </div>
+    <span class="carregando__conta">0</span>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__rotulo">ver</span></div>
+  <div class="progresso" aria-hidden="true"><span></span></div>
+
+  <header class="topo">
+    <a class="topo__marca" href="#abertura" aria-label="Início">
+      <svg viewBox="0 0 64 64" class="marca-svg"><circle class="marca-anel" cx="32" cy="32" r="22" /><circle class="marca-centro" cx="32" cy="32" r="7" /></svg>
+      <span>Herri</span>
+    </a>
+    <nav class="topo__nav" aria-label="Seções">
+      <a href="#virada">História</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#metodo">Método</a>
+      <a href="#contato" class="topo__cta magnetico">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Abertura -->
+    <section id="abertura" class="abertura">
+      <div class="abertura__fundo" aria-hidden="true">
+        <div class="grade"></div>
+        <div class="luz luz--a"></div>
+        <div class="luz luz--b"></div>
+      </div>
+      <div class="abertura__texto">
+        <p class="rotulo"><span class="ponto-vivo"></span> BI, confiabilidade e automação</p>
+        <h1 class="titulo-cinetico">
+          <span class="linha">Planilha colada</span>
+          <span class="linha">à mão vira</span>
+          <span class="linha"><em class="destaque">decisão<svg class="sublinhado" viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 14 C 80 4, 200 4, 296 12" /></svg></em>.</span>
+        </h1>
+        <p class="abertura__sub">Sou o Herri. Construo painéis em Power BI, automações em Python e interfaces que deixam claro o número que a gerência precisa discutir.</p>
+        <div class="abertura__acoes">
+          <a href="#projetos" class="botao botao--cheio magnetico">Ver projetos</a>
+          <a href="#contato" class="botao botao--linha magnetico">Falar comigo</a>
+        </div>
+      </div>
+
+      <!-- Desenho em traço: a planilha que se transforma em gráfico -->
+      <div class="abertura__arte" aria-hidden="true">
+        <svg viewBox="0 0 420 360" class="arte">
+          <g class="arte__planilha">
+            <rect x="20" y="20" width="380" height="250" rx="14" class="traco" />
+            <path d="M20 70 H400 M20 120 H400 M20 170 H400 M20 220 H400" class="traco traco--fino" />
+            <path d="M110 20 V270 M200 20 V270 M290 20 V270" class="traco traco--fino" />
+            <text x="34" y="52" class="arte__formula">=PROCV(A2;BASE!A:Z;14;0)</text>
+            <text x="300" y="104" class="arte__erro">#N/D</text>
+            <text x="120" y="204" class="arte__erro">#DIV/0!</text>
+          </g>
+          <g class="arte__grafico">
+            <path d="M40 300 H390" class="traco" />
+            <rect class="barra" x="56"  y="200" width="34" height="100" rx="6" />
+            <rect class="barra" x="112" y="170" width="34" height="130" rx="6" />
+            <rect class="barra" x="168" y="185" width="34" height="115" rx="6" />
+            <rect class="barra" x="224" y="140" width="34" height="160" rx="6" />
+            <rect class="barra" x="280" y="120" width="34" height="180" rx="6" />
+            <rect class="barra barra--proj" x="336" y="96" width="34" height="204" rx="6" />
+            <path class="tendencia" d="M73 190 L129 160 L185 172 L241 128 L297 106 L353 82" />
+            <circle class="tendencia-ponto" cx="353" cy="82" r="7" />
+          </g>
+        </svg>
+        <div class="selo selo--a"><b>145</b> tabelas no modelo</div>
+        <div class="selo selo--b"><b>0</b> colagens manuais</div>
+      </div>
+
+      <a href="#virada" class="rolar" aria-label="Rolar para a história"><span></span></a>
+    </section>
+
+    <!-- 2. A virada: cena fixa que avança com a rolagem -->
+    <section id="virada" class="virada">
+      <div class="virada__palco">
+        <div class="cena cena--1">
+          <svg viewBox="0 0 260 160" class="cena__icone" aria-hidden="true">
+            <rect x="10" y="40" width="70" height="90" rx="8" class="traco" />
+            <path d="M22 62 H68 M22 80 H68 M22 98 H56" class="traco traco--fino" />
+            <rect x="95" y="20" width="70" height="110" rx="8" class="traco" />
+            <path d="M107 44 H153 M107 62 H153 M107 80 H153 M107 98 H140" class="traco traco--fino" />
+            <rect x="180" y="50" width="70" height="80" rx="8" class="traco" />
+            <path d="M192 72 H238 M192 90 H226" class="traco traco--fino" />
+            <path d="M0 146 H260" class="traco" />
+          </svg>
+          <h2 class="cena__titulo">Todo setor tem <span class="ambar">aquela</span> planilha.</h2>
+        </div>
+
+        <div class="cena cena--2">
+          <p class="cena__sobre">Você conhece</p>
+          <h2 class="cena__lista">
+            <span class="item">12 MB.</span>
+            <span class="item">9 exports colados à mão.</span>
+            <span class="item">Fórmulas que <span class="riscado">ninguém</span> confere.</span>
+            <span class="item item--forte">Cada região com um número.</span>
+          </h2>
+        </div>
+
+        <div class="cena cena--3">
+          <div class="anel-cena" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <circle cx="100" cy="100" r="84" class="anel-cena__fundo" />
+              <circle cx="100" cy="100" r="84" class="anel-cena__ambar" />
+              <circle cx="100" cy="100" r="64" class="anel-cena__azul" />
+              <path d="M74 102 L94 122 L130 82" class="anel-cena__check" />
+            </svg>
+          </div>
+          <h2 class="cena__titulo cena__titulo--lado">E se ela virasse <span class="ambar">a fonte</span> da decisão?</h2>
+        </div>
+
+        <div class="cena cena--4">
+          <p class="cena__sobre">O que eu faço</p>
+          <div class="pilares">
+            <article class="pilar">
+              <svg viewBox="0 0 40 40" class="pilar__icone"><circle cx="20" cy="20" r="15" /><path d="M13 20 L18 25 L27 15" /></svg>
+              <h3>Base conferida</h3>
+              <p>Cada atualização é comparada com a anterior antes de alguém abrir o painel.</p>
+            </article>
+            <article class="pilar">
+              <svg viewBox="0 0 40 40" class="pilar__icone"><path d="M8 30 V18 M16 30 V10 M24 30 V20 M32 30 V14" /></svg>
+              <h3>Um número por pergunta</h3>
+              <p>Cada regra de negócio mora num lugar só, e todo mundo discute o mesmo valor.</p>
+            </article>
+            <article class="pilar">
+              <svg viewBox="0 0 40 40" class="pilar__icone"><path d="M6 28 C 14 28, 14 12, 22 12 S 30 22, 34 10" /><circle cx="34" cy="10" r="3" /></svg>
+              <h3>Leitura para decidir</h3>
+              <p>Telas que respondem "vamos bater a meta?" e "qual máquina para primeiro?".</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Números -->
+    <section class="numeros" aria-label="Números do trabalho">
+      <div class="numeros__grade">
+        <div class="numero"><span class="numero__valor" data-ate="1300" data-mais="+">0</span><span class="numero__rotulo">medidas DAX, com funções reaproveitadas entre telas</span></div>
+        <div class="numero"><span class="numero__valor" data-ate="145">0</span><span class="numero__rotulo">tabelas num modelo lido direto do ERP e do data lake</span></div>
+        <div class="numero"><span class="numero__valor" data-ate="5" data-fim="×">0</span><span class="numero__rotulo">de inflação corrigida na contagem de propostas</span></div>
+        <div class="numero"><span class="numero__valor" data-ate="3">0</span><span class="numero__rotulo">erros antigos achados pela conferência automática</span></div>
+      </div>
+    </section>
+
+    <!-- 4. Projetos: trilho horizontal no computador, pilha no celular -->
+    <section id="projetos" class="projetos">
+      <div class="projetos__cabeca">
+        <p class="rotulo">Projetos</p>
+        <h2 class="titulo-secao">Três trabalhos, <span class="ambar">dados fictícios</span>, problemas reais.</h2>
+      </div>
+      <div class="trilho">
+        <article class="projeto" data-cursor="ver">
+          <div class="projeto__midia projeto__midia--svg">
+            <svg viewBox="0 0 560 340" class="mini-painel" aria-hidden="true">
+              <rect x="16" y="16" width="160" height="70" rx="12" class="mp-cartao" />
+              <rect x="192" y="16" width="160" height="70" rx="12" class="mp-cartao" />
+              <rect x="368" y="16" width="176" height="70" rx="12" class="mp-cartao" />
+              <text x="32" y="44" class="mp-rot">Faturado</text><text x="32" y="70" class="mp-val">89,2%</text>
+              <text x="208" y="44" class="mp-rot">Projeção</text><text x="208" y="70" class="mp-val">3 cenários</text>
+              <text x="384" y="44" class="mp-rot">Conferência</text><text x="384" y="70" class="mp-val mp-ok">pronto</text>
+              <rect x="16" y="102" width="528" height="222" rx="12" class="mp-cartao" />
+              <path d="M44 296 H520" class="mp-eixo" />
+              <path class="mp-faixa" d="M380 150 L520 120 L520 200 L380 214 Z" />
+              <g class="mp-barras"></g>
+              <path class="mp-meta" d="M44 160 H520" />
+            </svg>
+          </div>
+          <div class="projeto__texto">
+            <span class="projeto__n">01</span>
+            <h3>Inteligência comercial em Power BI</h3>
+            <p>Troquei uma planilha montada à mão por um modelo que lê direto da fonte, confere cada carga e projeta o fechamento do ano em três cenários.</p>
+            <ul class="etiquetas"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Python</li><li>HTML e SVG em medidas</li></ul>
+            <p class="projeto__nota">Demo pública num cenário inventado de software por assinatura, com 65 telas e base aleatória.</p>
+          </div>
+        </article>
+
+        <article class="projeto" data-cursor="ver">
+          <div class="projeto__midia">
+            <img src="./imagens/painel-visao.webp" alt="Visão geral do painel de manutenção com OEE, MTBF, MTTR e fila de decisão" loading="lazy" />
+          </div>
+          <div class="projeto__texto">
+            <span class="projeto__n">02</span>
+            <h3>Painel de manutenção e confiabilidade</h3>
+            <p>Quatro telas para quem cuida de planta: OEE, MTBF, MTTR, ordens de serviço e uma fila de decisão com a chance de falha em 90 dias pela Weibull.</p>
+            <ul class="etiquetas"><li>React</li><li>TypeScript</li><li>Weibull</li><li>FMEA</li></ul>
+            <p class="projeto__nota">Dados do gerador fictício do meu Power BI de confiabilidade, três plantas inventadas.</p>
+          </div>
+        </article>
+
+        <article class="projeto" data-cursor="ver">
+          <div class="projeto__midia">
+            <img src="./imagens/galeria.webp" alt="Galeria com 12 microinterações, como botão magnético, curtir e sinal vital" loading="lazy" />
+          </div>
+          <div class="projeto__texto">
+            <span class="projeto__n">03</span>
+            <h3>Galeria de microinterações</h3>
+            <p>48 interações em 7 áreas, de manutenção a marketing, feitas para testar com mouse e teclado e reaproveitar nos painéis.</p>
+            <ul class="etiquetas"><li>React</li><li>CSS</li><li>Acessibilidade</li></ul>
+            <p class="projeto__nota">Cada interação respeita quem pede menos movimento no sistema.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Método: linha que se desenha ligando 4 passos -->
+    <section id="metodo" class="metodo">
+      <p class="rotulo">Método</p>
+      <h2 class="titulo-secao">Do dado bruto à reunião, <span class="ambar">em quatro passos</span>.</h2>
+      <div class="metodo__trilha">
+        <svg class="metodo__linha" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path d="M20 60 C 180 0, 320 120, 500 60 S 820 0, 980 60" /></svg>
+        <ol class="passos">
+          <li class="passo"><span class="passo__n">1</span><h3>Entender a pergunta</h3><p>Qual decisão o número precisa apoiar, e quem vai olhar.</p></li>
+          <li class="passo"><span class="passo__n">2</span><h3>Conferir a base</h3><p>Comparar com o sistema de origem antes de fazer qualquer gráfico.</p></li>
+          <li class="passo"><span class="passo__n">3</span><h3>Automatizar</h3><p>Script que valida e só publica o que passou nas regras.</p></li>
+          <li class="passo"><span class="passo__n">4</span><h3>Mostrar claro</h3><p>Tela que responde a pergunta em cinco segundos.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Ferramentas em faixa corrida -->
+    <section class="faixas" aria-label="Ferramentas">
+      <div class="faixa"><div class="faixa__trilho">
+        <span>Power BI</span><span>DAX</span><span>Power Query</span><span>Python</span><span>PowerShell</span><span>SQL</span><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Python</span><span>PowerShell</span><span>SQL</span>
+      </div></div>
+      <div class="faixa faixa--inversa"><div class="faixa__trilho">
+        <span>Confiabilidade</span><span>Weibull</span><span>FMEA</span><span>React</span><span>TypeScript</span><span>Inteligência comercial</span><span>Confiabilidade</span><span>Weibull</span><span>FMEA</span><span>React</span><span>TypeScript</span><span>Inteligência comercial</span>
+      </div></div>
+    </section>
+
+    <!-- 7. Contato: a marca se revela como no fim de um vídeo -->
+    <section id="contato" class="contato">
+      <div class="contato__marca">
+        <svg viewBox="0 0 64 64" class="marca-svg marca-svg--grande" aria-hidden="true"><circle class="marca-anel" cx="32" cy="32" r="22" /><circle class="marca-centro" cx="32" cy="32" r="7" /></svg>
+        <h2 class="contato__nome">Herri<span class="ambar">coding</span></h2>
+      </div>
+      <p class="contato__frase">Dados que a gerência confia o bastante para discutir a causa.</p>
+      <p class="pilula">Aberto a vagas de BI e inteligência comercial</p>
+      <div class="abertura__acoes contato__acoes">
+        <a class="botao botao--cheio magnetico" href="https://github.com/herrisonn" target="_blank" rel="noopener">GitHub</a>
+        <a class="botao botao--linha magnetico" href="#" data-falta="linkedin">LinkedIn</a>
+      </div>
+      <footer class="rodape">Todos os números, nomes e telas desta página são de projetos com dados fictícios ou públicos. Nenhum dado de empresa aparece aqui.</footer>
+    </section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

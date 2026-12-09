@@ -1,6 +1,6 @@
 # Estado do trabalho
 
-Atualizado em 2026-12-03 por Claude, depois da expansão da galeria para 48 interações.
+Atualizado em 2026-12-09 por Claude, ao entregar o portfólio animado.
 
 ## Objetivo
 
@@ -10,10 +10,12 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 
 <!-- só o que o Herri pediu; cada linha com a origem -->
 
-- [ ] Herri revisar o PR das 48 interações por área e juntar ao main.
+- [ ] Herri revisar o portfólio animado e passar o LinkedIn. Origem: PR do portfólio.
 - [ ] Escolher qual identidade visual é a base: `fmea-vivo/design/tokens.css` (IBM Plex Sans, azul #2350c8) ou `ci-confiabilidade-inteligente/apps/web` (Next 15.5, navy #1B2A4A). Origem: pedido do Herri em 2026-12-03, ainda sem resposta.
 
 ## Decisões
+
+- 2026-12-09: portfólio em Vite, TypeScript, GSAP e Lenis, sem React, paleta da galeria mais âmbar #f0b54a no papel do dourado do vídeo. ROR aparece só como desenho e números de processo, sem print, porque o Herri rejeitou a vitrine HTML do ROR em 2026-12-04. Origem: decisão de Claude, a confirmar com o Herri.
 
 <!-- data, decisão, origem -->
 
@@ -34,9 +36,13 @@ Criar um projeto novo neste repositório agregando recursos e reaproveitando os 
 - Galeria com 12 microinterações, build sem erro, testada no Chromium em 1280 px e 390 px. Prova: commit 4f5d2a9, juntado ao main pelo PR 2.
 - 36 interações novas em 6 áreas com filtro por área, build sem erro, cliques testados no Chromium em 1280 px e 390 px sem erro no console. Prova: `galeria/src/interacoes/<area>/` e o commit da expansão. Prévia versão 2 no mesmo link.
 
+- PR 3 das 48 interações juntado ao main. Prova: commit 32598cc em origin/main.
+
+- Portfólio animado com 7 cenas, build sem erro, testado no Chromium em 1440 px e 390 px sem erro no console. Prova: `portfolio/` e vídeo em `/mnt/project-files/portfolio-animado/`.
+
 ## Próximo passo
 
-Esperar a revisão do Herri sobre as 48 interações e o PR.
+Esperar a revisão do Herri sobre o portfólio e o PR.
 
 ## Não verificado
 
